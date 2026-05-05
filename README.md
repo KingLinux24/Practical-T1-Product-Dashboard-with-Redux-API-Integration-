@@ -1,16 +1,33 @@
-# React + Vite
+# 🚀 React Practical Assignments Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the completed practical assignments for my web development exam. It features a modern, responsive React application built with Vite, utilizing global state management and asynchronous API calls.
 
-Currently, two official plugins are available:
+## 📋 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project successfully fulfills the following assignment requirements:
+* **A1 — React App Setup with Git:** Initialized a fast React environment using Vite and maintained version control via Git/GitHub.
+* **A3 — Timer App (Start / Stop / Reset):** Implemented a memory-safe stopwatch using React Hooks (`useState`, `useRef`).
+* **Practical T1 — Product Dashboard:** A fully functional e-commerce storefront pulling real-world data from an external API, managed entirely by Redux Toolkit.
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Global State Management:** Uses Redux Toolkit to manage product data, loading states, and error handling across the application.
+* **Live API Integration:** Fetches product details (images, prices, categories) asynchronously using Axios and the FakeStoreAPI.
+* **Dynamic Search:** Includes a real-time search filter allowing users to instantly find products by title.
+* **Modern UI/UX:** Styled with a premium dark-gradient theme, hover animations, glass-morphism effects, and custom scrollbars for a "web-shop" feel.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Framework:** React 18 (via Vite)
+* **State Management:** Redux Toolkit (`react-redux`, `@reduxjs/toolkit`)
+* **HTTP Client:** Axios
+* **Styling:** Pure CSS with custom animations and gradients
+* **Version Control:** Git & GitHub
+
+## 💻 How to Run Locally
+
+To view this project on your local machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/KingLinux24/Practical-T1-Product-Dashboard-with-Redux-API-Integration-.git](https://github.com/KingLinux24/Practical-T1-Product-Dashboard-with-Redux-API-Integration-.git)
